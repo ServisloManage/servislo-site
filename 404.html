@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servislo</title>
+<style>
+  body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f7f5f0;color:#17161c;
+       display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;text-align:center}
+  main{max-width:480px}
+  h1{font-size:26px;margin:0 0 10px}
+  a.btn{display:inline-block;margin-top:18px;background:#e5322d;color:#fff;padding:12px 22px;
+        border-radius:999px;text-decoration:none}
+</style>
+<script>
+  // Table QR / NFC codes: servislo.ae/s/<code> is handled by the Servislo system.
+  // GitHub Pages cannot proxy, so forward the visitor there instead.
+  (function () {
+    var p = location.pathname;
+    if (p.indexOf('/s/') === 0 && p.length > 3) {
+      location.replace('https://team.servislo.ae' + p + location.search);
+    }
+  })();
+</script>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>That link doesn’t exist on this site.</p>
+  <a class="btn" href="/">Back to Servislo</a>
+</main>
+</body>
+</html>
