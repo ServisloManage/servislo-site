@@ -5,7 +5,7 @@ const CONTACT = {
   email: 'hello@servislo.ae',
   instagram: 'servislo.ae',
   tiktok: 'servislo.ae',
-  whatsapp: '971522855112',
+  whatsapp: '971522855118',
 };
 
 (function () {
